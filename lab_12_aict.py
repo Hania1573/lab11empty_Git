@@ -49,6 +49,8 @@ for file_number in range(1, number_of_files + 1):
     total_mb = total_mb + file_mb
  
 print("Total size (MB):", total_mb)
+print("Total size (GB):", round(total_mb / 1024, 2))  # Added GB conversion output
+
 
 number_of_files = int(input("How many files? "))
 while number_of_files <= 0:
@@ -80,6 +82,8 @@ for file_number in range(1, number_of_files + 1):
     total_mb = total_mb + file_mb
  
 total_gb = total_mb / 1024
+print("Total size converted to GB:", round(total_gb, 2))  # Added GB conversion output
+
 transfer_seconds = (total_mb * 8) / speed_mbps
  
 if total_gb <= available_gb:
