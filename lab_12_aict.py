@@ -1,4 +1,4 @@
-
+#improved in a meaningful way
 #lab10
 # --- INPUT SECTION ---
 student_name = input("Enter your name: ")
@@ -102,6 +102,8 @@ else:
     #fixed
 if total_gb == available_gb:
     print("Equal")
+else:
+    print("Not Equal")
     #test case B
    #fixed
 total = 0
